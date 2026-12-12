@@ -28,7 +28,7 @@ Start with the part of the business that needs to work better. An integration, a
 
 <img src="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/work.webp" width="1440" alt="">
 
-<h3><a href="https://yaqyn.dev/work/projects/hyperquote/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yaqyn/yaqyn/3e9749c9e488917d9ae2797228eec8f346b1d168/assets/profile/hyperquote-logo.png"><img src="https://raw.githubusercontent.com/yaqyn/yaqyn/3e9749c9e488917d9ae2797228eec8f346b1d168/assets/profile/hyperquote-logo-light.png" width="400" alt="HyperQuote"></picture></a></h3>
+<h3><a href="https://yaqyn.dev/work/projects/hyperquote/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/hyperquote-wordmark-dark.svg"><img src="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/hyperquote-wordmark-light.svg" width="400" alt="HyperQuote"></picture></a></h3>
 
 Designed and developed by Abdulrahman M. Yaqyn at ModernGroup, HyperQuote connects material requests and quotations with inventory, payment, and delivery. The case study shows how the public catalogue, customer portal, internal workspace, and driver view support different parts of the same order.
 

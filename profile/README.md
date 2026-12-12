@@ -24,7 +24,7 @@ Start with the part of the business that needs to work better. An integration, a
 
 <img src="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/separator.svg" width="1440" height="18" alt="">
 
-## <img src="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/work.svg" width="22" height="22" alt=""> Selected commercial work
+## <img src="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/work.svg" width="22" height="22" alt=""> Selected Projects
 
 <img src="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/work.webp" width="1440" alt="">
 
@@ -39,11 +39,18 @@ Designed and developed by Abdulrahman M. Yaqyn at ModernGroup, HyperQuote connec
 
 [Read the case study](https://yaqyn.dev/work/projects/hyperquote/) · [Explore the public showcase](https://github.com/yaqyn/HyperQuote)
 
-### Modern Construction for Contracting · Bilingual website
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/modern-white.svg">
+  <img src="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/modern-ink.svg" width="104" alt="">
+</picture>
 
-The website lets customers browse services and past projects in English or Arabic. An inquiry can carry the service or project the visitor was viewing into the contact form, so they can start with the details that matter instead of explaining the context again.
+### Modern Construction for Contracting
 
-[Visit the website](https://www.moderngroupco.com/) · [Explore the public showcase](https://github.com/yaqyn/Modern)
+Modern is a regional contractor founded in Egypt in 2016. Its founders have worked in Saudi Arabia’s construction sector since 2008, and the company established Modern KSA in 2023. Its work spans residential, commercial, and infrastructure projects, including construction, mechanical and electrical works, and finishing.
+
+The bilingual company website brings Modern’s services, project portfolio, and inquiry process together. Visitors can carry the service or project they were viewing into the contact form.
+
+[Visit Modern’s official website](https://www.moderngroupco.com/) · [Explore the website showcase](https://github.com/yaqyn/Modern)
 
 The showcases document product behavior and design decisions. HyperQuote’s public demo uses fictional records. Application source is private for both projects.
 

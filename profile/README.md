@@ -68,7 +68,9 @@ The showcases document product behavior and design decisions. HyperQuote’s pub
 
 Email [contact@yaqyn.dev](mailto:contact@yaqyn.dev) with the workflow or customer experience that needs attention, the tools involved, and what a better result would look like. A short description is enough for the first conversation; there is no need to share confidential records or credentials.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/yaqyn-small-white-solid.svg">
-  <img src="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/yaqyn-small-black-solid.svg" width="42" alt="">
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/yaqyn-small-white-solid.svg">
+    <img src="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/yaqyn-small-black-solid.svg" width="42" alt="">
+  </picture>
+</p>

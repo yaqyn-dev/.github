@@ -1,29 +1,67 @@
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/yaqyn-dust-poster.webp">
-  <img src="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/yaqyn-dust-intro.gif" width="1920" height="640" alt="Yaqyn Development">
-</picture>
+<img src="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/cover.webp" width="1500" alt="">
 
 # Yaqyn Development
 
-**Business software, intelligence, and brand experiences.**
+**Custom business software, business intelligence, and digital experiences.**
 
-Yaqyn Development designs and builds software, information tools, and digital experiences around the way a business works. The starting point is a specific task: what someone needs to decide, which records they rely on, and what must happen next.
+Yaqyn Development designs and builds software for the way a business works. That might mean giving staff one place to manage requests and approvals, defining the numbers a manager uses to make a decision, or making it easier for customers to find the right service and send a useful inquiry.
 
-[Selected client work](https://yaqyn.dev/work/career/) · [Discuss your project](mailto:contact@yaqyn.dev)
+Start with the part of the business that needs to work better. An integration, a reporting problem, or a website can be a project on its own. A wider build can connect those pieces when they share the same records or workflow.
 
-## Areas of work
+[Discuss your project](mailto:contact@yaqyn.dev) · [Browse selected work](https://yaqyn.dev/work/career/)
 
-| Area | Scope |
-| --- | --- |
-| **Business software and backend** | Internal systems, customer portals, APIs, databases, and integrations for defined workflows. |
-| **DevOps and infrastructure** | Deployment environments, delivery automation, monitoring, and recovery planning for the software in scope. |
-| **Business intelligence** | Data preparation, metric definitions, dashboards, and reporting tied to decisions and source records. |
-| **Applied AI** | Model evaluation, retrieval, and assistants for specific tasks, with human review where the consequences of an error call for it. |
-| **Brand and digital experience** | Brand strategy, visual and verbal identity, websites, and interfaces. |
+## <img src="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/systems.svg" width="22" height="22" alt=""> What Yaqyn Development builds
 
-## Selected work
+**Business software and integrations.** Internal systems, customer portals, APIs, and databases. Define who can act on a record, which system owns it, and what happens when a request needs approval or correction.
 
-- **[HyperQuote](https://yaqyn.dev/work/projects/hyperquote/)** connects building-materials requests, quotations, inventory, payments, and delivery for Egypt’s construction industry. The [public showcase](https://github.com/yaqyn/HyperQuote) uses fictional data and illustrates the workflow, not business outcomes. Application source is private.
-- **[Modern Construction for Contracting](https://github.com/yaqyn/Modern)** presents services and project galleries in English and Arabic. A visitor can carry the service or project they were exploring into an inquiry. The repository is a showcase; application source stays private.
+**Business intelligence.** Data preparation, metric definitions, dashboards, and reporting. Agree on what a figure counts and where it comes from before using it to compare performance or make an operational decision.
 
-A focused integration, reporting problem, or website can be scoped on its own. For a project conversation, email [contact@yaqyn.dev](mailto:contact@yaqyn.dev) with the task, the tools currently involved, and what needs to improve.
+**Applied AI and automation.** Evaluate and integrate models for a defined task, such as finding information in company documents or preparing a draft for review. Check performance against realistic examples and decide which outputs need human approval. Use conventional software when a rule or a query does the job more reliably.
+
+**Brand and digital experience.** Visual and verbal identity, company websites, and customer interfaces. Design around what visitors need to understand or do, whether that means comparing services, finding relevant work, or asking for a quote.
+
+**Infrastructure and delivery.** Deployment environments, release automation, monitoring, and recovery planning where the project calls for them. Agree on how the software will be operated and who owns that work after launch.
+
+<img src="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/separator.svg" width="1440" height="18" alt="">
+
+## <img src="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/work.svg" width="22" height="22" alt=""> Selected commercial work
+
+<img src="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/work.webp" width="1440" alt="">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/hyperquote.svg">
+  <img src="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/hyperquote-black.svg" width="64" height="64" alt="">
+</picture>
+
+### HyperQuote · Building-materials procurement
+
+Designed and developed by Abdulrahman M. Yaqyn at ModernGroup, HyperQuote connects material requests and quotations with inventory, payment, and delivery. The case study shows how the public catalogue, customer portal, internal workspace, and driver view support different parts of the same order.
+
+[Read the case study](https://yaqyn.dev/work/projects/hyperquote/) · [Explore the public showcase](https://github.com/yaqyn/HyperQuote)
+
+### Modern Construction for Contracting · Bilingual website
+
+The website lets customers browse services and past projects in English or Arabic. An inquiry can carry the service or project the visitor was viewing into the contact form, so they can start with the details that matter instead of explaining the context again.
+
+[Visit the website](https://www.moderngroupco.com/) · [Explore the public showcase](https://github.com/yaqyn/Modern)
+
+The showcases document product behavior and design decisions. HyperQuote’s public demo uses fictional records. Application source is private for both projects.
+
+<img src="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/separator.svg" width="1440" height="18" alt="">
+
+## <img src="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/delivery.svg" width="22" height="22" alt=""> How an engagement works
+
+<img src="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/delivery.webp" width="1440" alt="">
+
+1. **Understand the work.** Walk through a real example with the people who do it. Identify the records, tools, and exceptions that determine how it gets done today.
+2. **Agree on scope and acceptance.** Decide what should change first, what stays in place, and what a working result needs to demonstrate. If an integration or an AI feature is uncertain, test that assumption before making the rest of the project depend on it.
+3. **Build and review in stages.** Review representative tasks with the people who will use the system. Decide what needs to be documented at handover and who will maintain the parts that go live.
+
+## <img src="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/contact.svg" width="22" height="22" alt=""> Discuss your project
+
+Email [contact@yaqyn.dev](mailto:contact@yaqyn.dev) with the workflow or customer experience that needs attention, the tools involved, and what a better result would look like. A short description is enough for the first conversation; there is no need to share confidential records or credentials.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/yaqyn-small-white-solid.svg">
+  <img src="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/yaqyn-small-black-solid.svg" width="42" alt="">
+</picture>

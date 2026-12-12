@@ -29,8 +29,8 @@ Start with the part of the business that needs to work better. An integration, a
 <img src="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/work.webp" width="1440" alt="">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/hyperquote-signature-dark.svg">
-  <img src="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/hyperquote-signature-light.svg" width="312" height="64" alt="">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/hyperquote-reference-dark.svg">
+  <img src="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/hyperquote-reference-light.svg" width="370" alt="">
 </picture>
 
 ### HyperQuote · Building-materials procurement

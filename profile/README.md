@@ -29,8 +29,8 @@ Start with the part of the business that needs to work better. An integration, a
 <img src="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/work.webp" width="1440" alt="">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/hyperquote-lockup-dark.svg">
-  <img src="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/hyperquote-lockup-light.svg" width="369" height="64" alt="">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/hyperquote-signature-dark.svg">
+  <img src="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/hyperquote-signature-light.svg" width="312" height="64" alt="">
 </picture>
 
 ### HyperQuote · Building-materials procurement
@@ -40,8 +40,8 @@ Designed and developed by Abdulrahman M. Yaqyn at ModernGroup, HyperQuote connec
 [Read the case study](https://yaqyn.dev/work/projects/hyperquote/) · [Explore the public showcase](https://github.com/yaqyn/HyperQuote)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/modern-lockup-dark.svg">
-  <img src="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/modern-lockup-light.svg" width="310" alt="">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/modern-signature-dark.svg">
+  <img src="https://raw.githubusercontent.com/yaqyn-dev/.github/main/profile/assets/edition/modern-signature-light.svg" width="312" alt="">
 </picture>
 
 ### Modern Construction for Contracting
